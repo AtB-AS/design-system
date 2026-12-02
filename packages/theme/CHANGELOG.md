@@ -1,5 +1,12 @@
 # Changelog
 
+## [16.6.0](https://github.com/AtB-AS/design-system/compare/theme@v16.5.0...theme@v16.6.0) (2026-12-02)
+
+
+### Features
+
+* **theme:** update design tokens ([#438](https://github.com/AtB-AS/design-system/issues/438)) ([953bdf8](https://github.com/AtB-AS/design-system/commit/953bdf8db38ecd42ea48dc628ac0140dfa62b09a))
+
 ## [16.5.0](https://github.com/AtB-AS/design-system/compare/theme@v16.4.0...theme@v16.5.0) (2026-11-16)
 
 
