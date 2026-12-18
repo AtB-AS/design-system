@@ -36,18 +36,6 @@ export type StatusColor<T = ContrastColor> = {
 export type StatusColorName = keyof Theme['color']['status'];
 export type StatusColors = Theme['color']['status'];
 
-export type InteractiveColor<T = ContrastColor> = {
-  default: T;
-  hover: T;
-  active: T;
-  disabled: T;
-  outline: T;
-  destructive: T;
-};
-export type InteractiveColorName = keyof Theme['color']['interactive'];
-export type InteractiveColors = Theme['color']['interactive'];
-export type InteractiveState = keyof InteractiveColor;
-
 export type SurfaceColor<T = ContrastColor> = {
   strong: T;
   strongHighlight: T;
@@ -104,18 +92,12 @@ export interface Theme {
       }
     };
 
-    interactive: {
-      0: InteractiveColor<ContrastColor>;
-      1: InteractiveColor<ContrastColor>;
-      2: InteractiveColor<ContrastColor>;
-      3: InteractiveColor<ContrastColor>;
-      destructive: InteractiveColor<ContrastColor>;
-    };
-
     surface: {
       neutral: SurfaceColor<ContrastColor>;
       accent: SurfaceColor<ContrastColor>;
       valid: SurfaceColor<ContrastColor>;
+      info: SurfaceColor<ContrastColor>;
+      warning: SurfaceColor<ContrastColor>;
       error: SurfaceColor<ContrastColor>;
     };
 
