@@ -1,5 +1,12 @@
 # Changelog
 
+## [16.7.0](https://github.com/AtB-AS/design-system/compare/theme@v16.6.0...theme@v16.7.0) (2026-12-18)
+
+
+### Features
+
+* remove interactive and add surface info/warning ([#440](https://github.com/AtB-AS/design-system/issues/440)) ([b1142d2](https://github.com/AtB-AS/design-system/commit/b1142d287b36c0e03aaf31b324e50ed6ad3d3649))
+
 ## [16.6.0](https://github.com/AtB-AS/design-system/compare/theme@v16.5.0...theme@v16.6.0) (2026-12-02)
 
 
