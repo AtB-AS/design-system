@@ -1,5 +1,12 @@
 # Changelog
 
+## [18.22.0](https://github.com/AtB-AS/design-system/compare/generate-assets@v18.21.0...generate-assets@v18.22.0) (2026-12-28)
+
+
+### Features
+
+* add noInternet mono status icon ([18c6768](https://github.com/AtB-AS/design-system/commit/18c6768a1a06bac83f17b51ee8508d06eb78fbd3))
+
 ## [18.21.0](https://github.com/AtB-AS/design-system/compare/generate-assets@v18.20.0...generate-assets@v18.21.0) (2026-11-23)
 
 
